@@ -1,0 +1,1 @@
+Yay, it sets up the creation of a page!
