@@ -1,0 +1,1 @@
+This is a footer. Go to a [link](www.google.com).
